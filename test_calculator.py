@@ -10,4 +10,6 @@ def test_multiply():
     assert calculator.multiply(2, 3) == 6
 
 def test_divide():
-    assert calculator.divide(6,3) == 2
+    assert calculator.divide(6, 3) == 2
+
+
