@@ -11,5 +11,6 @@ def test_multiply():
 
 def test_divide():
     assert calculator.divide(6, 3) == 2
+# minor change for scm polling
 
 
